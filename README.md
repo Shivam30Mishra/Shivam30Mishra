@@ -381,7 +381,7 @@ timeline
 
 <div align="center">
 
-<img height="185" src="https://github-readme-stats.vercel.app/api?username=Shivam30Mishra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=F472B6&text_color=C9D1D9&include_all_commits=true&count_private=true&rank_icon=github&show=prs_merged,prs_merged_percentage"/>
+<img height="185" src="https://raw.githubusercontent.com/Shivam30Mishra/Shivam30Mishra/stats-output/github-stats.svg"/>
 <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivam30Mishra&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8"/>
 
 <br/><br/>
