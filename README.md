@@ -381,20 +381,12 @@ timeline
 
 <div align="center">
 
-<img height="185" src="https://github-readme-stats.vercel.app/api?username=Shivam30Mishra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=F472B6&text_color=C9D1D9&include_all_commits=true&count_private=true&rank_icon=github"/>
+<img height="185" src="https://github-readme-stats.vercel.app/api?username=Shivam30Mishra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=F472B6&text_color=C9D1D9&include_all_commits=true&count_private=true&rank_icon=github&show=prs_merged,prs_merged_percentage"/>
 <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivam30Mishra&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8"/>
 
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Shivam30Mishra&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Shivam30Mishra&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=14&margin-h=10"/>
-
-<br/><br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shivam30Mishra&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=F472B6&point=FFFFFF&area=true&area_color=7C3AED&radius=8"/>
 
 <br/><br/>
 
